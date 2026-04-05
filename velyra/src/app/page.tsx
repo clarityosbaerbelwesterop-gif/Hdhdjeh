@@ -1,20 +1,23 @@
+import { Navbar } from "@/components/landing/Navbar";
+import { Hero } from "@/components/landing/Hero";
+import { Features } from "@/components/landing/Features";
+import { Modules } from "@/components/landing/Modules";
+import { Testimonials } from "@/components/landing/Testimonials";
+import { Pricing } from "@/components/landing/Pricing";
+import { CTA } from "@/components/landing/CTA";
+import { Footer } from "@/components/landing/Footer";
+
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center">
-      <div className="text-center">
-        <h1 className="font-display text-6xl font-bold tracking-tight">
-          <span className="text-gradient-gold">VELYRA</span>
-        </h1>
-        <p className="mt-4 text-lg text-muted-foreground">
-          Next-Generation AI-Native Enterprise Resource Planning
-        </p>
-        <div className="mt-8 flex items-center justify-center gap-4">
-          <div className="h-2 w-2 rounded-full bg-[#c8a97e] animate-pulse" />
-          <span className="text-sm text-muted-foreground">
-            System wird initialisiert...
-          </span>
-        </div>
-      </div>
+    <div className="landing-page bg-white text-neutral-900 antialiased">
+      <Navbar />
+      <Hero />
+      <Features />
+      <Modules />
+      <Testimonials />
+      <Pricing />
+      <CTA />
+      <Footer />
     </div>
   );
 }
