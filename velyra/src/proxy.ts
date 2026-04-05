@@ -10,6 +10,19 @@ const publicPaths = [
   "/features",
   "/api/auth",
   "/api/stripe/webhook",
+  // Prototype mode: allow dashboard access without auth
+  "/dashboard",
+  "/finance",
+  "/hr",
+  "/sales",
+  "/supply-chain",
+  "/manufacturing",
+  "/procurement",
+  "/plm",
+  "/analytics",
+  "/ai-agents",
+  "/settings",
+  "/import-export",
 ];
 
 function isPublicPath(pathname: string): boolean {
