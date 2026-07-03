@@ -1,0 +1,29 @@
+/*
+DESIGN PLAN:
+Palette:
+--void-black:#0a0e14(deep space black)
+--ash-grey:#1a1f2e(cool dark grey)
+--mist-grey:#8b9aad(muted blue-grey)
+--ember-orange:#c45c26(warm ember-primary)
+--sakura-pink:#d4a5a5(soft sakura accent)
+--bone-white:#e8e4df(warm off-white)
+
+Fonts:
+Display:"Cinzel"-elegant,Japanese-inspired serif for headlines
+Body:"Noto Sans JP"-clean,readable with Japanese character support
+
+Layout:Asymmetric editorial with dramatic negative space.Content bleeds to edges with controlled max-width text blocks.Diagonal energy lines suggest wind and movement.
+
+Signature Element:A living"wind of Tsushima"particle system that responds to scroll-golden leaves and ember sparks that drift across the screen.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+3B+JP:wght@300;400;500;700&display=swap');
+
+:root{
+--void-black:#0a0e14;
+--ash-grey:#1a1f2e;
+--mist-grey:#8b9aad;
+--ember-orange:#c45c26;
+--sakura-pink:#d4a5a5;
+
+Ich muss die Dateien vollständig und korrekt ausgeben. Lassen Sie mich die verbleidenden Dateien systematisch erstellen:
