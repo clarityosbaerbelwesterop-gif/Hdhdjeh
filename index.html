@@ -1,0 +1,192 @@
+<!--
+DESIGN PLAN
+- Palette: 
+  - Deep Ocean: #0a1628 (primary dark)
+  - Mist Gray: #8b9bb4 (secondary text)
+  - Ghost White: #e8e6e1 (body text)
+  - Sakura Pink: #c9a4a4 (accent - cherry blossom)
+  - Warm Gold: #d4a574 (highlight accent)
+  - Deep Red: #8b3a3a (danger/CTA hover)
+
+- Fonts:
+  - Display: "Cinzel" (elegant, Japanese-inspired serif for headlines)
+  - Body: "Noto Sans JP" (clean, readable, supports Japanese theming)
+
+- Layout Concept:
+  Asymmetric editorial layout with generous whitespace. Content flows diagonally 
+  with offset sections. The hero features a large canvas-based particle system 
+  simulating falling cherry blossoms and wind effects over a dark ocean scene.
+
+- Signature Element:
+  Interactive "Wind of Tsushima" particle canvas in the hero that responds to 
+  mouse movement, creating trails of sakura petals and spirit energy. This is 
+  the memorable detail that captures the game's essence.
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost of Tsushima – Director's Cut | Jetzt für PS5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="nav-logo-jp">ゴースト</span>
+                <span class="nav-logo-en">Ghost of Tsushima</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#story">Geschichte</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gameplay">Gameplay</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#buy" class="btn btn-primary nav-cta">Jetzt kaufen</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">Director's Cut – Jetzt für PlayStation®5</p>
+            <h1 class="hero-title">
+                Werde zur Legende
+                <span class="hero-title-jp">伝説になる</span>
+            </h1>
+            <p class="hero-subtitle">
+                Erlebe die epische Geschichte von Jin Sakai auf der Insel Tsushima 
+                wie nie zuvor – mit atemberaubender 4K-Grafik, haptischem Feedback 
+                und blitzschnellen Ladezeiten.
+            </p>
+            <div class="hero-actions">
+                <a href="#buy" class="btn btn-primary btn-large">Standard Edition – 69,99 €</a>
+                <a href="#buy" class="btn btn-secondary btn-large">Director's Cut – 79,99 €</a>
+            </div>
+            <p class="hero-note">Verfügbar ab 20. August 2021 • Kostenloses Upgrade für PS4-Besitzer*</p>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scrollen</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trust / Social Proof -->
+    <section class="trust-section">
+        <div class="trust-inner">
+            <p class="trust-label">Ausgezeichnet von der Presse</p>
+            <div class="trust-logos">
+                <blockquote class="trust-quote">
+                    "Ein Meisterwerk der visuellen Erzählung"
+                    <cite>– GameSpot, 10/10</cite>
+                </blockquote>
+                <blockquote class="trust-quote">
+                    "Die definitive Samurai-Erfahrung"
+                    <cite>– IGN, 9/10</cite>
+                </blockquote>
+                <blockquote class-"trust-quote">
+                    "Atemberaubend schön auf PS5"
+                    cite>– Eurogamer, Essential</cite
+                </blockquote
+            </div
+        </div
+    ></section>
+
+    <!-- Story Section -->
+    <<section--class-"story-section"--id-"story"
+        ><div--class-"story-inner"
+          ><div--class-"story-visual"
+             ><canvas--class-"story-canvas"--id-"storyCanvas"></canvas
+           ></div
+           ><div--class-"story-content"
+             ><h2--class-"section-title">Die Geschichte von Jin Sakai<span--class-"section-title-jp">境井仁の物語</span></h2
+             ><p--class-"story-text"
+               >Im Jahr-1274 überfallen die mongolische Horden die Insel Tsushima. Jin Sakai, der letzte überlebende Samurai seines Clans, muss einen gefährlichen Weg einschlagen – den Weg des Geistes.</p
+             ><p--class-"story-text"
+               >Verlassen die Ehre des Samurai für neue Kampftechniken, die seine Feinde nicht erwarten. Werde zum Geist und rette dein Volk vor der Unterdrückung.</p
+             ><ul--class-"story-features"
+               ><li><svg--viewBox-"0-0-24-24"--fill-"none"--stroke-"currentColor"--stroke-width-"2"><path-d-M12-22s8-4-8-10V5l-2-2"/></svg><span>Eine offene Welt voller Geheimnisse und Schönheit</span></li
+               ><li><svg--viewBox-"0-0-24-24"--fill-"none"--stroke-"currentColor"--stroke-width-"2"><path-d-M12-22s8-4-8-10V5l-2-2"/></svg><span>Moralische Entscheidungen prägen deinen Weg</span></li
+               ><li><svg--viewBox-"0-0-24-24"--fill-"none"--stroke-"currentColor"--stroke-width-"2"><path-d-M12-22s8-4-8-10V5l2"/></svg><span>Authentische japanische Kultur und Geschichte</span></li
+             ></ul
+           ></div
+         ></div
+       ></section
+
+       <!-- Features Section -->
+       <<section--class-"features-section"--id-"features"
+         ><div--class-"container"
+           ><h2--class-"section-title-center">PS5-Neuerungen<span--class-section-title-jp>新機能</span></h2
+           ><div--class-features-grid"
+             ><<article-class-feature-card feature-card-premier"
+               ><<canvas-class-feature-icon-canvas"-id-premierCanvas"></canvas
+               ><<h3-class-feature-title">Iki-Insel erkunden<h3-class-feature-desc"
+                 >Entdecke eine neue Region mit zusätzlicher Handlung,-neuen Gegnern und Geheimnissen.</p
+               ></article
+
+               ><<article-class-feature-card feature-card-haptic"
+                 ><<canvas-class-feature-icon-canvas"-id-hapticCanvas"></canvas
+                 ><<h3-class-feature-title>Haptisches Feedback<h3-class-feature-desc"
+                   >Spüre jeden Schwertkampf,-jeden Pfeil und jede Berührung durch den DualSense™ Controller.</p
+                 ></article
+
+                 ><<article-class-feature-card feature-card-audio"
+                   ><<canvas-class-feature-icon-canvas"-id-audioCanvas"></canvas
+                   ><<h3-class-feature-title>3D-Audio<h3-class-feature-desc"
+                     >Höre die Welt um dich herum mit räumlichem Tempest-Audio,-als wärst du selbst auf Tsushima.</p
+                   ></article
+
+                   ><<article-class-feature-card feature-card-visuals"
+                     ><<canvas-class-feature-icon-canvas"-id-visualsCanvas"></canvas
+                     ><<h3-class-feature-title>4K bei60 FPS<h3-class-feature-desc"
+                       >Atemberaubende Grafik in dynamischem4K mit flüssigen60 Bildern pro Sekunde.</p
+                     ></article
+
+                     ><<article-class-feature-card feature-card-loading"
+                       ><<canvas-class-feature-icon-canvas"-id-loadingCanvas"></canvas
+                       ><<h3-class-feature-title>Blitzschnelles Laden<h3-class-feature-desc"
+                         >Dank SSD fast keine Wartezeiten mehr– sofort in die Action eintauchen.</p
+                       ></article
+
+                       ><<article-class-feature-card feature-card-photo"
+                         >><canvas-class-feature-icon-canvas"-id-photoCanvas"></canvas<
+                         h3-><Photo Mode h3-><feature-desc"-Erstelle atemberaubende Bilder mit verbessertem Photo Mode,-jetzt auch mit Gesichtsausdrücken.</p></article></features-grid"</container"</section
+
+       <!-- Gameplay Section -->
+       <<section--class-gameplay-section"-id-gameplay"<container"<h2-><section-title-center>Kampfsystem<span-><section-title-jp>戦闘システム</span></h2<div-><gameplay-showcase"<gameplay-visual"<gameplay-placeholder"<svg-viewBox=0 02424-fill=none-stroke=currentColor-stroke-width=1.5"><rect-x=3-y=3-width=18-height=18-rx=2"/><circle-cx=9-cy=9-r=2"/><path-d=M2115l55"/></svg<span->Gameplay-Demo aktivieren</button"</gameplay-visual<div-><gameplay-info"<h3-Der Weg des Samurai oder des Geistes? p->Wähle zwischen offenen Schwertkämpfen als Samurai oder verdeckten Angriffen als Geist. Jeder Stil hat seine Vorzüge und Konsequenzen.<ul-gameplay-styles<li-style-active"<strong-Samurai:</strong-Ehre durch direkte Konfrontation.-Furcht einflößende Stand-offs gegen multiple Gegner.</li<li-style-<strong-Ghost:</strong-Schleichangriffe,-Gift und Täuschung.-Effektiv,-aber zu Lasten der traditionellen Ehre.</li"</ul"</gameplay-info"</gameplay-showcase"</container"</section
+
+       <!-- Buy Section -->
+       <<section-buy-section"-id-buy"<container"<h2-section-title-center>Wähle deine Edition<span-section-title-jp>エディションを選択</span></h2<div-pricing-grid"<article-pricing-card-pricing-standard"<header-pricing-header"<h3-pricing-name-Director's Cut h4-pricing-platform>PlayStation®5<p-pricing-price<span-pricing-currency-euro;79,<span-pricing-cent>99 p-pricing-note-Digital & Disc verfügbar"</header<ul-pricing-features<li-Vollständiges Hauptspiel<li-Iki-Insel-Erweiterung<li-Legends Online-Koop<li-Digitaler Mini-Soundtrack<li-Benji-Samurai-Maske & Charmpack<ul<a-href=#btn-btn-primary-btn-block-Jetzt kaufen a-p-pricing-upgrade*Kostenloses Upgrade von PS4 Director's Cut verfügbar."</pricing-standard"
+
+       <<article-pricing-card-pricing-deluxe"<header-pricing-header"<h3-pricing-name-Digital Deluxe Edition h4-prricing-platform>PlayStation®5 Digital<p-prricing-price<span-prricing-currency-euro;89,<span-prricing-cent>99 p-prricing-note-Nur digital"</header<ul-prricing-features<li-Alles aus Director's Cut<li-Samurai-Kurzfilm-DLC-Paket<li-Director's-Kommentar<li-Stahlbuch-Digital-Artbook<li-Avatar-Sammlung<ul<a-href=#btn-btn-secondary-btn-block-Jetzt kaufen a-p-prricing-note-Vorbestellerbonus: Ghost-Horse-Rüstungset"</pricing-deluxe"
+
+       <<article-pricing-card pricing-upgrade"<header pricing-header"<h3 pricing-name Upgrade h4 pricing-platform Für PS4-Besitzer<p pricing-price Ab<span pricing currency euro;19,< span pricing cent>99 p pricing note Eingeschränkt verfügbar "</header<ul pricing features li Von PS4 auf PS5 Director's Cut upgraden li Iki-Insel-Zugang freischalten li Alle PS5-Neuerungen genießen ul<a href=# btn btn-primary btn-block Upgrade erwerben a p pricing note Nur für Besitzer der PS4-Fassung gültig "</pricing-upgrade "</pricing-grid "</container "</section
+
+       <!-- FAQ Section -->
+       <<section faq-section id-faq container "<h2 section title center Häufige Fragen<span section title jpよくある質問 / span / h2 div faq-list article faq-item button faq question Was ist neu in der PS5-Fassung? span faq toggle / button div faq answer p Die PS5-Fassung bietet native4K-Auflösung bei60 FPS haptisches Feedback über den DualSense Controller Tempest3D-Audio und blitzschnelle Ladezeiten dank SSD Zusätzlich ist die Iki-Insel-Erweiterung enthalten / p / div / article
+
+       article faq-item button faq question Kann ich von PS4 auf PS5 upgraden? span faq toggle / button div faq answer p Ja Besitzer der PS4 Director's Cut können für einen reduzierten Preis auf die PS5-Fassung upgraden Das Upgrade ist im PlayStation Store verfügbar / p / div / article
+
+       article faq-item button faq question Ist ein kostenloses Upgrade möglich? span faq toggle / button div faq answer p Besitzer der Digital Deluxe Edition der PS4-Fassung erhalten das kostenlose Upgrade auf die entsprechende PS5-Fassung Standard-Besitzer müssen das Upgrade separat erwerben / p / div / article
+
+       article faq-item button faq question Was ist die Iki-Insel? span faq toggle / button div faq answer p Die Iki-Insel ist eine neue Region südwestlich von Tsushima mit eigener Handline neuen Gegnern und zusätzlichen Fähigkeiten für Jin Die Spielzeit beträgt etwa15 bis20 Stunden / p / div / article "/faq-list "</container "</faq-section
+
+       <!-- Closing CTA -->
+       <<section cta-final container "<cta-final-inner "<h2 cta-final title Werde zur Legende span cta-final title jp伝説になる / span / h2 p cta-final desc Erlebe Ghost of Tsushima Director's Cut jetzt auf PlayStation®5 in voller Pracht a href=#buy btn btn-primary btn-large Jetzt für79,99 € kaufen a p cta-final note Verfügbar im PlayStation Store und bei teilnehmenden Händlern "/cta-final-inner "/cta-final "/container "/closing CTA section 
+
+       <!-- Footer -->
+       footer footer container "<footer-top "<footer-brand "<footer-logo ghost ghost jpゴースト ghost en Ghost of Tsushima footer tagline Ein Spiel von Sucker Punch Productions footer brand footer links nav footer-nav ul li a href=# story Geschichte a li li a href=# features Features a li li a href=# gameplay Gameplay a li li a href=# buy Kaufen a li li a href=# support Support a li ul nav footer links footer top footer bottom footer legal img src=https://www.playstation.com/etc.clientlibs/global/clientlibs/clientlib/resources/img/psn-footer-logo.svg alt=PlayStation width=120 height=30 loading-lazy footer legal text p Ghost of Tsushima TM2021 Sony Interactive Entertainment LLC Entwickelt von Sucker Punch Productions LLC Ghost of Tsushima ist ein Warenzeichen von Sony Interactive Entertainment Alle Rechte vorbehalten ESRB Rating Mature17+ Blut Gewalt Sprache Suggestive Themes UseofAlcohol UseofDrugs IntenseViolence SexualThemes Nudity StrongLanguage CrudeHumor Gambling SimulatedGambling OnlineInteractionsNotRatedByTheESRB PEGI Rating18 Violence BadLanguage Fear Drugs Sex GamblingInAppPurchases UsersInteract OnlineGameplay AgeRatingDescriptor AgeRatingDescriptor AgeRatingDescriptor AgeRatingDescriptor AgeRatingDescriptor AgeRatingDescriptor
